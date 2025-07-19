@@ -13,6 +13,10 @@ body {
   min-height: 100vh;
 }
 
+.san-serif {
+  font-family: 'Open Sans', sans-serif;
+}
+
 .app {
   min-height: 100vh;
   padding: 20px;
