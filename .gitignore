@@ -1,0 +1,24 @@
+#Environment variables
+.env
+.env.local
+.env.*.local
+
+#Node 
+node_modules/
+.next/
+
+#Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
